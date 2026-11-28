@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeskCraft — Mini E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <h1>DeskCraft Store</h1>
+        <p class="subtitle">Workspace &amp; study essentials</p>
+      </div>
+      <div id="cart-badge" class="cart-badge" aria-live="polite">Cart: 0 items</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="catalog-heading">
+      <h2 id="catalog-heading">Products</h2>
+      <div id="catalog-grid" class="catalog-grid"></div>
+    </section>
+
+    <section class="cart-section" aria-labelledby="cart-heading">
+      <h2 id="cart-heading">Shopping Cart</h2>
+      <div id="cart-container"></div>
+
+      <div class="summary-box">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="subtotal">₹0</span>
+        </div>
+        <div class="summary-row">
+          <span>Delivery (Free on orders ₹500+)</span>
+          <span id="delivery">₹0</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Grand Total</span>
+          <span id="total">₹0</span>
+        </div>
+
+        <button type="button" id="checkout-btn" class="btn btn-primary" disabled>
+          Checkout Preview
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="checkout-dialog" class="checkout-dialog" aria-labelledby="dialog-title">
+    <h2 id="dialog-title">Order Summary (Demo Only)</h2>
+    <p class="demo-notice">
+      Demonstration preview only — no real payment, charge, or order processing takes place.
+    </p>
+    <div id="dialog-items" class="dialog-items"></div>
+    <p id="dialog-total" class="dialog-total"></p>
+    <div class="dialog-actions">
+      <button type="button" id="confirm-demo-btn" class="btn btn-primary">
+        Place Demo Order
+      </button>
+      <button type="button" id="close-dialog-btn" class="btn btn-secondary">
+        Close
+      </button>
+    </div>
+  </dialog>
+</body>
+</html>
